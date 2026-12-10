@@ -56,7 +56,7 @@ change the level during a match, that match does not count. Play Nearby matches 
 Achievements count at any level.
 
 **Does the app collect any data?**
-No. The privacy policy is at https://redheart826.github.io/CardGame-Privacy/
+Nothing that says who you are. The privacy policy is at https://redheart826.github.io/CardGame-Privacy/
 
 ## Online play
 
@@ -64,24 +64,25 @@ No. The privacy policy is at https://redheart826.github.io/CardGame-Privacy/
 Sign in to Game Center in the Settings app. Then, on the main menu, tap Play with Others under Hokm or Pasoor:
 - **Create a table** to host a game. The waiting room shows a four-character code; send it to your friends with Share the code. Tap Start whenever you like: the computer plays any empty seat.
 - **Join with a code** to sit at a friend's table: type the code they sent you.
-- **Find players** to let Game Center find other players for you. These games count in the league.
+- **Find players** to be seated at once: at an open table if there is one, otherwise at a new table of your own, where you play the computer until other players arrive and take its seats. These games count in the league.
+- **Open tables** lists the tables that are open to everyone, with their free seats. Tap one to sit down, even if the match has started.
 
 Hokm takes up to four players, Pasoor two.
 
 **My friend can't find my table.**
-Check that you both chose the same game (a Hokm code does not open a Pasoor table), that you both have the latest version of the app, and that you are both signed in to Game Center. The code works while your table is waiting for players; once the match has started or the table is full, nobody else can join.
+Check that you both chose the same game (a Hokm code does not open a Pasoor table), that you both have the latest version of the app, and that you are both signed in to Game Center. The code works while your table is waiting for players; once a table with a code has started or is full, nobody else can join.
 
 **Can I talk to the other players?**
 You can send a short preset message or a sticker from a fixed list. There is no typing and no chat.
 
 **How do leagues work?**
-Games with players Game Center finds earn points: 3 for a win (4 if your team made a Kot in Hokm), 1 for a loss played to the end, 0 for leaving. Seasons last four weeks. The top fifth of Division 1 move up to the Premier League; the bottom fifth of the Premier League move down. Games at a table with a code do not count.
+Games from Find players and open tables earn points: 3 for a win (4 if your team made a Kot in Hokm), 1 for a loss played to the end, 0 for leaving. A game counts for you if you were at the table from the first deal and at least one other person played; if you sat down after the start, or nobody else came, it does not. Seasons last four weeks. The top fifth of Division 1 move up to the Premier League; the bottom fifth of the Premier League move down. Games at a table with a code do not count.
 
 **Is there a time limit?**
 Online games have a turn timer. If you run out of time, or leave, the computer plays your turns until you come back. You can return to the table until the match ends.
 
 **What data does online play send?**
-Moves, your seat, and the messages and stickers you pick go to the other players through Apple's Game Center servers. The developer receives nothing. See the privacy policy: https://redheart826.github.io/CardGame-Privacy/
+Moves, your seat, and the messages and stickers you pick go to the other players through Apple's Game Center servers. A table that is open to everyone is listed in the app's iCloud database with its game, code and seats, and no name. See the privacy policy: https://redheart826.github.io/CardGame-Privacy/
 
 ## Requirements
 
