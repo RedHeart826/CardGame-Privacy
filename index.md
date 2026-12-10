@@ -1,12 +1,12 @@
 # Privacy Policy — Hokm and Pasoor
 
-**Last updated: November 9, 2026**
+**Last updated: December 10, 2026**
 
 ## Overview
 Hokm and Pasoor ("the App", formerly Reza's Cards and Reza's Suite), published by RedHeart, is a card game app featuring Pasoor and Hokm. Your privacy is important to us.
 
 ## Data Collection
-The App does **not** collect any personal data. We do not run any servers, and no information about you or your games is ever sent to us. No accounts are required to use the App. Three optional features share a little information with others, never with us: Play Nearby with the other devices at your table, and Game Center and online play with Apple. All are described below.
+The App does **not** collect any personal data. We do not run any servers of our own, and nothing that says who you are is ever sent to us. No accounts are required to use the App. Three optional features share a little information with others: Play Nearby with the other devices at your table, and Game Center and online play with Apple. From version 4.1, a table you open to all players is kept, without any name, in a list in the App's database at Apple's iCloud, which we can see. All are described below.
 
 ## Data Storage
 All game progress, settings, statistics and your Play Nearby name are stored **locally on your device** using standard iOS storage. Deleting the App deletes them.
@@ -49,18 +49,37 @@ Game Center. Online play is optional. The App does not start it until you choose
   only their own hand and the cards played on the table, and keeps the copy out of sight.
 - **Leagues and wins.** Your league points and online wins are stored in Game Center leaderboards
   (Apple's service) and are shown to other Game Center players under your Game Center name.
-- **Nothing reaches us.** We run no server and receive none of this information. Apple handles it under
-  Apple's privacy policy: https://www.apple.com/legal/privacy/
+- **Nothing reaches us.** We run no server and receive none of this information; the one exception is
+  the list of open tables, described in the next section. Apple handles it under Apple's privacy
+  policy: https://www.apple.com/legal/privacy/
 - **On your device only.** The list of your recent online matches is kept only on your device. Deleting
   the App deletes it.
 - **Signing out.** You can sign out of Game Center at any time in the Settings app, under Game Center.
   Everything else in the App works without it.
 
+## Open tables (from version 4.1)
+From version 4.1, Play with Others shows the online tables that are open to all players, and Find
+players seats you at one of them or opens a table for you.
+
+- **What is in the list.** For each open table: the game (Hokm or Pasoor), the table's random
+  four-character code, how many seats it has and how many are free. No name, no Game Center name and
+  nothing about your cards or your moves.
+- **Where it is kept.** In the App's public database in Apple's iCloud (CloudKit). Anyone using the App
+  can read the list. As with every iCloud record, Apple stores with each entry an anonymous identifier
+  of the iCloud account that created it. It is not your name, email address or Apple Account, and we
+  do not use it. As the developer we can see these entries in Apple's CloudKit console.
+- **How long.** The entry is removed when the table is full, when the match ends or when you leave.
+  If the App is closed suddenly the entry can stay behind; the App ignores entries that have not been
+  renewed for about a minute, and replaces an old entry the next time the same device opens a table.
+- **iCloud.** Reading the list needs no iCloud account. Opening a table to all players needs your
+  device to be signed in to iCloud; if it is not, Find players uses Game Center's own player search.
+- **Private tables.** A table you create with a code is never put in the list.
+
 ## Analytics & Tracking
 The App does **not** use any analytics, advertising SDKs, or tracking technologies.
 
 ## Third-Party Services
-The App does **not** integrate with any third-party data services. Play Nearby uses Apple's built-in Multipeer Connectivity framework, which runs on your device; leaderboards and online play use Apple's Game Center, only if you sign in.
+The App does **not** integrate with any third-party data services. Play Nearby uses Apple's built-in Multipeer Connectivity framework, which runs on your device; leaderboards and online play use Apple's Game Center, only if you sign in; the list of open tables uses Apple's iCloud (CloudKit).
 
 ## Children's Privacy
 The App does not knowingly collect any information from children. In Play Nearby, the name a player types is shown only to the other players at the same table, who are physically nearby. Online play has no chat and no typed messages, only fixed preset phrases and stickers, and it uses players' Game Center names.
